@@ -1,0 +1,10 @@
+[
+  {
+    "label": "Gradle: Build Plugin",
+    "command": "./gradlew build"
+  },
+  {
+    "label": "Gradle: Run Paper Server",
+    "command": "./gradlew runServer"
+  }
+]

@@ -1,0 +1,6 @@
+name: InvFramesPlugin
+version: "${version}"
+main: "io.github.baltikaa9.invframesplugin.InvFramesPlugin"
+api-version: "1.21.8"
+description: Плагин для управления рамками.
+author: baltikaa9
